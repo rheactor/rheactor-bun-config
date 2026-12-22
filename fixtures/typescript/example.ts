@@ -7,7 +7,7 @@
 export const arrayTypeA: Array<number> = new Array<number>();
 
 // oxlint-disable-next-line typescript/array-type
-export const arrayTypeB: ReadonlyArray<number> = [1, 2, 3];
+export const arrayTypeB: readonly number[] = [1, 2, 3];
 
 // oxlint-disable-next-line typescript/array-type
 export const arrayTypeC: { abc: number }[] = [{ abc: 123 }];

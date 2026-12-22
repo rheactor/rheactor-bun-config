@@ -292,7 +292,7 @@ export const allRules: RuleMap = {
 
   /** TypeScript rules */
   // "typescript/adjacent-overload-signatures": "off",
-  "typescript/array-type": ["warn", { default: "array-simple" }],
+  "typescript/array-type": ["warn", { default: "array-simple", readonly: "generic" }],
   // "typescript/await-thenable": "warn",
   "typescript/ban-ts-comment": [
     "warn",
