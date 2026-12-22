@@ -14,7 +14,7 @@ import {
 
 // Rule: vitest/no-mocks-import
 // eslint-disable-next-line vitest/no-mocks-import
-import { named as _named } from "#fixtures/vitest/__mocks__/support";
+import { named as _named } from "#/fixtures/vitest/__mocks__/support";
 
 // eslint-disable-next-line vitest/consistent-vitest-vi vitest/prefer-import-in-mock vitest/require-hook
 vitest.mock("", { spy: true });

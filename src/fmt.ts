@@ -1,4 +1,4 @@
-import { defaultIgnorePatterns } from "#ignore-patterns";
+import { defaultIgnorePatterns } from "#/ignore-patterns";
 
 const config = {
   ignorePatterns: [...defaultIgnorePatterns],

@@ -1,4 +1,4 @@
-import { nodeRules } from "#oxlint.config.ts";
+import { nodeRules } from "#/lint";
 
 const config = {
   rules: nodeRules,

@@ -1,4 +1,4 @@
-import { defaultIgnorePatterns } from "#ignore-patterns";
+import { defaultIgnorePatterns } from "#/ignore-patterns";
 
 type RuleLevel = "off" | "warn" | "error";
 

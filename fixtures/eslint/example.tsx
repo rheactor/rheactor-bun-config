@@ -525,13 +525,13 @@ export const noPromiseExecutorReturnVoidAllowed = new Promise(
 export const noRegExpSpaces = /foo  bar/v;
 
 // @ts-expect-error: default reassign
-export { default } from "#fixtures/eslint/support";
+export { default } from "#/fixtures/eslint/support";
 
 // @ts-expect-error: default reassign
 export { items as default };
 
 // @ts-expect-error: default reassign
-export { named as default } from "#fixtures/eslint/support";
+export { named as default } from "#/fixtures/eslint/support";
 
 export function noReturnAssign() {
   // Rule: eslint/no-return-assign

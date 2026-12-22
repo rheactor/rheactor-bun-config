@@ -9,7 +9,7 @@ import { type Mode } from "node:fs";
 
 // @ts-expect-error: css
 // eslint-disable-next-line import/first
-import "#fixtures/import/example.css";
+import "#/fixtures/import/example.css";
 
 // Rule: import/no-namespace
 // eslint-disable-next-line import/first import/no-namespace
@@ -17,17 +17,17 @@ import * as path from "node:path";
 
 // Rule: import/no-empty-named-blocks
 // eslint-disable-next-line import/first import/no-empty-named-blocks
-import {} from "#fixtures/eslint/example";
+import {} from "#/fixtures/eslint/example";
 // Rule: import/no-self-import
 // eslint-disable-next-line import/first import/no-cycle import/no-self-import  import/newline-after-import
-import { named as namedB } from "#fixtures/import/example";
+import { named as namedB } from "#/fixtures/import/example";
 export const mode: Mode = "r";
 
 export const named = 123;
 
 // Rule: import/export
 // eslint-disable-next-line import/export import/no-cycle
-export * from "#fixtures/import/support";
+export * from "#/fixtures/import/support";
 
 // eslint-disable-next-line no-console
 console.log(path.basename(""), namedB);
@@ -35,12 +35,12 @@ console.log(path.basename(""), namedB);
 // @ts-expect-error: This fixture requests a default export from a named-only module.
 // Rule: import/default
 // eslint-disable-next-line import/first import/default
-import missingDefault from "#fixtures/import/support";
+import missingDefault from "#/fixtures/import/support";
 
 export const importedDefault = missingDefault;
 
 // eslint-disable-next-line eslint/no-duplicate-imports import/first import/no-namespace
-import * as support from "#fixtures/import/support";
+import * as support from "#/fixtures/import/support";
 
 // @ts-expect-error: This fixture reads a name that is not exported by the module.
 // Rule: import/namespace

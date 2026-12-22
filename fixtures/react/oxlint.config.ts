@@ -1,4 +1,4 @@
-import { jsxRules } from "#oxlint.config.ts";
+import { jsxRules } from "#/lint";
 
 const config = {
   rules: jsxRules,

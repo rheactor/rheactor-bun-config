@@ -1,4 +1,4 @@
-import { allRules } from "#oxlint.config.ts";
+import { allRules } from "#/lint";
 
 const config = {
   rules: allRules,

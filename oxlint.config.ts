@@ -1,1 +1,1 @@
-export { default } from "./src/lint.ts";
+export { default } from "#/lint";

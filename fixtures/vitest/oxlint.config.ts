@@ -1,4 +1,4 @@
-import { vitestRules } from "#oxlint.config.ts";
+import { vitestRules } from "#/lint";
 
 const config = {
   rules: vitestRules,

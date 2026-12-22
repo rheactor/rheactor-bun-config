@@ -372,7 +372,7 @@ export class PreferEventTarget extends EventEmitter {
 
 // Rule: unicorn/prefer-export-from
 // eslint-disable-next-line unicorn/prefer-export-from
-import { named } from "#fixtures/unicorn/support";
+import { named } from "#/fixtures/unicorn/support";
 
 export { named };
 
