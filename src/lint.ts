@@ -14,6 +14,9 @@ function isPackageInstalled(packageName: string) {
   }
 }
 
+const identifierPattern = "^_*(?:[A-Z_]*|[a-zA-Z]+)$";
+const identifierOptions = { classFields: true, ignoreDestructuring: true };
+
 export const allRules: RuleMap = {
   /** ESLint rules */
   // "eslint/accessor-pairs": "off",
@@ -39,11 +42,7 @@ export const allRules: RuleMap = {
   "eslint/guard-for-in": "warn",
   // "eslint/id-denylist": "off",
   // "eslint/id-length": "off",
-  "eslint/id-match": [
-    "warn",
-    `^_*(?:[A-Z_]*|[a-zA-Z]+)$`,
-    { classFields: true, ignoreDestructuring: true },
-  ],
+  "eslint/id-match": ["warn", identifierPattern, identifierOptions],
   // "eslint/init-declarations": "off",
   "eslint/logical-assignment-operators": ["warn", "always", { enforceForIfStatements: true }],
   "eslint/max-classes-per-file": "warn",
@@ -828,6 +827,16 @@ const config = {
   overrides: [
     { files: ["**/*.ts"], rules: nodeRules },
     { files: ["**/*.tsx"], rules: jsxRules },
+    {
+      files: ["**/*.jsx", "**/*.tsx"],
+      rules: {
+        "eslint/id-match": [
+          "warn",
+          identifierPattern,
+          { ...identifierOptions, onlyDeclarations: true },
+        ],
+      },
+    },
     { files: ["**/*.test.ts", "**/*.test.tsx"], rules: vitestRules },
   ],
   options: {

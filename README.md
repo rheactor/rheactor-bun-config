@@ -90,5 +90,5 @@ bun run lint
 ```
 
 O Bun pode retornar sucesso com avisos. Para exigir zero avisos, acrescente `--max-warnings=0` à
-chamada do linter. No Bun 1.5.0, `eslint/id-match` também verifica nomes de tags JSX como `h1`.
-Revise os resultados antes de alterar a expressão regular compartilhada.
+chamada do linter. Em JSX e TSX, `eslint/id-match` verifica apenas declarações para aceitar tags
+como `h1`. Em JS e TS, a regra também verifica referências.
