@@ -20,6 +20,11 @@ const identifierOptions = { classFields: true, ignoreDestructuring: true };
 export const allRules: RuleMap = {
   /** Bun rules */
   "bun/consistent-directive-prefix": "warn",
+  "bun/jsx-no-forbidden-nesting": "error",
+  "bun/react-no-latest-value-ref": "warn",
+  "bun/react-no-local-render-helpers": "warn",
+  "bun/react-no-namespace-hooks": "warn",
+  "bun/react-prefer-updater-function": "warn",
   /** ESLint rules */
   // "eslint/accessor-pairs": "off",
   "eslint/array-callback-return": ["warn", { checkForEach: true }],
