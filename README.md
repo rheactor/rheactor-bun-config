@@ -1,7 +1,18 @@
-﻿# @rheactor/rheactor-bun-config
+# @rheactor/rheactor-bun-config
 
 Configuração compartilhada para Bun 1.5 ou superior. O Bun lê os arquivos no formato Oxc e executa o
 lint e a formatação nativamente. O pacote distribui TypeScript diretamente, sem etapa de build.
+
+## Instalação pelo GitHub
+
+Depois que a branch principal estiver publicada, instale o pacote no projeto consumidor.
+
+```sh
+bun add -d github:rheactor/rheactor-bun-config
+```
+
+Mantenha o lockfile versionado para reproduzir a mesma revisão no CI. Use a mesma versão do Bun no
+desenvolvimento e no CI.
 
 ## Instalação local
 
@@ -21,6 +32,10 @@ Use o arquivo local apenas para testes. Para compartilhar o projeto, use uma ver
 commit acessível à equipe. Mantenha a versão do Bun alinhada entre desenvolvimento e CI.
 
 ## Configuração mínima
+
+O Bun 1.5 reconhece automaticamente os nomes abaixo. Eles permitem compartilhar a configuração
+TypeScript e detectar plugins opcionais sem instalar Oxlint ou Oxfmt. Nomes como
+`bun-lint.config.ts` e `bun-formatter.config.ts` não são detectados.
 
 Crie `oxlint.config.ts` na raiz.
 

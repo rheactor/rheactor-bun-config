@@ -3,6 +3,10 @@
   "version": "1.0.0",
   "description": "Shared Bun lint and format configuration for Rheactor projects.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rheactor/rheactor-bun-config.git"
+  },
   "files": [
     "AGENTS.md",
     "src"
