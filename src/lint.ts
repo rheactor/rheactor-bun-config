@@ -25,6 +25,13 @@ export const allRules: RuleMap = {
   "bun/react-no-local-render-helpers": "warn",
   "bun/react-no-namespace-hooks": "warn",
   "bun/react-prefer-updater-function": "warn",
+  "bun/axios-no-unbounded-requests": "warn",
+  "bun/no-cast-to-brand": "warn",
+  "bun/no-negative-repeat-count": "warn",
+  "bun/no-redundant-catch-type": "warn",
+  "bun/no-unhandled-emitter-errors": "warn",
+  "bun/no-useless-spread-fallback": "warn",
+  "bun/prefer-timeout-signal": "warn",
   /** ESLint rules */
   // "eslint/accessor-pairs": "off",
   "eslint/array-callback-return": ["warn", { checkForEach: true }],
