@@ -282,7 +282,8 @@ switch (items.length) {
   // no default
 }
 
-export const fileTest = existsSync(".") && readFileSync(".", "utf8");
+export const fileTest =
+  existsSync(import.meta.filename) && readFileSync(import.meta.filename, "utf8");
 
 export const fileMode: Mode = "r";
 

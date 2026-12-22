@@ -30,6 +30,7 @@ export const defaultIgnorePatterns = [
   "node_modules/",
   "out/",
   "storybook-static/",
+  // eslint-disable-next-line bun/no-literal-temp-dir -- Repository-relative ignore pattern.
   "/tmp/",
   "vendor/",
 ];

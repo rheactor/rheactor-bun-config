@@ -32,6 +32,13 @@ export const allRules: RuleMap = {
   "bun/no-unhandled-emitter-errors": "warn",
   "bun/no-useless-spread-fallback": "warn",
   "bun/prefer-timeout-signal": "warn",
+  "bun/no-console-window-flash": "warn",
+  "bun/no-cwd-dependent-path": "warn",
+  "bun/no-eager-dynamic-import": "warn",
+  "bun/no-eager-native-addon": "warn",
+  "bun/no-literal-temp-dir": "warn",
+  "bun/no-unportable-commands": "warn",
+  "bun/prefer-url-for-sibling-files": "warn",
   /** ESLint rules */
   // "eslint/accessor-pairs": "off",
   "eslint/array-callback-return": ["warn", { checkForEach: true }],
