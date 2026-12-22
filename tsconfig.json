@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "allowImportingTsExtensions": true,
+    "jsx": "react-jsx",
+    "noEmit": true,
+    "types": ["node", "react"],
+    "paths": {
+      "#/*": ["./src/*"],
+      "#fixtures/*": ["./fixtures/*"],
+      "#oxfmt.config.ts": ["./oxfmt.config.ts"],
+      "#oxlint.config.ts": ["./oxlint.config.ts"]
+    }
+  },
+  "include": [
+    "src/**/*.ts",
+    "fixtures/**/*.ts",
+    "fixtures/**/*.tsx",
+    "oxfmt.config.ts",
+    "oxlint.config.ts"
+  ],
+  "exclude": ["dist", "node_modules"]
+}

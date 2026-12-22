@@ -1,0 +1,59 @@
+{
+  "name": "@rheactor/rheactor-bun-config",
+  "version": "1.0.0",
+  "description": "Shared Bun lint and format configuration for Rheactor projects.",
+  "license": "MIT",
+  "files": [
+    "AGENTS.md",
+    "src",
+    "oxfmt.config.ts",
+    "oxlint.config.ts"
+  ],
+  "type": "module",
+  "imports": {
+    "#/*": "./src/*",
+    "#fixtures/*": "./fixtures/*",
+    "#oxfmt.config.ts": "./oxfmt.config.ts",
+    "#oxlint.config.ts": "./oxlint.config.ts"
+  },
+  "exports": {
+    "./fmt": "./oxfmt.config.ts",
+    "./lint": "./oxlint.config.ts"
+  },
+  "scripts": {
+    "check:fmt": "bun fmt --check . '!fixtures/eslint/example-bom.ts'",
+    "check:lint": "bun lint --no-script ./src ./fixtures ./*.config.ts --ignore-pattern fixtures/eslint/example-legacy.cjs && bun lint --no-script -c ./fixtures/eslint/oxlint.config.ts ./fixtures/eslint/example-legacy.cjs",
+    "fix:fmt": "bun fmt . '!fixtures/eslint/example-bom.ts'",
+    "fix:lint": "bun lint --no-script --fix ./src ./fixtures ./*.config.ts --ignore-pattern fixtures/eslint/example-legacy.cjs && bun lint --no-script --fix -c ./fixtures/eslint/oxlint.config.ts ./fixtures/eslint/example-legacy.cjs",
+    "lint": "bun run typecheck && bun run check:lint && bun run check:fmt",
+    "lint:fix": "bun run typecheck && bun run fix:lint && bun run fix:fmt",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.0"
+  },
+  "peerDependencies": {
+    "next": "^16.4.3",
+    "react": "^19.3.1",
+    "vitest": "^5.0.5"
+  },
+  "peerDependenciesMeta": {
+    "next": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    },
+    "vitest": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "bun": ">=1.5.0"
+  }
+}
