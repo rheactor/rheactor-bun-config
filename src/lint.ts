@@ -346,7 +346,7 @@ export const allRules: RuleMap = {
   // "typescript/no-non-null-asserted-optional-chain": "warn",
   "typescript/no-non-null-assertion": "warn",
   // "typescript/no-redundant-type-constituents": "warn",
-  // "typescript/no-require-imports": "off",
+  "typescript/no-require-imports": ["warn", { allow: ["[.]node$"] }],
   // "typescript/no-restricted-types": "off",
   "typescript/no-this-alias": ["warn", { allowedNames: ["self", "that"] }],
   "typescript/no-unnecessary-boolean-literal-compare": "warn",
