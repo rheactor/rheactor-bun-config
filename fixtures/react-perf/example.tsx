@@ -12,10 +12,10 @@ export function Component({ ..._props }: Properties) {
     <div>
       <Component
         // Rule: react-perf/jsx-no-jsx-as-prop
-        // oxlint-disable-next-line react-perf/jsx-no-jsx-as-prop
+        // eslint-disable-next-line react-perf/jsx-no-jsx-as-prop
         item={<div />}
         // Rule: react-perf/jsx-no-new-array-as-prop
-        // oxlint-disable-next-line react-perf/jsx-no-new-array-as-prop
+        // eslint-disable-next-line react-perf/jsx-no-new-array-as-prop
         array={[1, 2, 3]}
         // Rule: react-perf/jsx-no-new-object-as-prop
         // Inline objects are allowed.

@@ -18,6 +18,8 @@ const identifierPattern = "^_*(?:[A-Z_]*|[a-zA-Z]+)$";
 const identifierOptions = { classFields: true, ignoreDestructuring: true };
 
 export const allRules: RuleMap = {
+  /** Bun rules */
+  "bun/consistent-directive-prefix": "warn",
   /** ESLint rules */
   // "eslint/accessor-pairs": "off",
   "eslint/array-callback-return": ["warn", { checkForEach: true }],

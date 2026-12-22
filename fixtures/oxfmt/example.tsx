@@ -1,4 +1,4 @@
-// oxlint-disable-next-line no-warning-comments
+// eslint-disable-next-line no-warning-comments
 /** @todo Test. */
 export function jsdoc(value = 1) {
   return (
