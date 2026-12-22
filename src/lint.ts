@@ -39,6 +39,7 @@ export const allRules: RuleMap = {
   "bun/no-literal-temp-dir": "warn",
   "bun/no-unportable-commands": "warn",
   "bun/prefer-url-for-sibling-files": "warn",
+  "bun/no-side-effects-on-import": "warn",
   /** ESLint rules */
   // "eslint/accessor-pairs": "off",
   "eslint/array-callback-return": ["warn", { checkForEach: true }],
@@ -856,6 +857,14 @@ const config = {
         "**/{middleware,proxy}.{js,ts}",
       ],
       rules: { "import/no-default-export": "off" },
+    },
+    {
+      files: [
+        "**/scripts/**",
+        "**/bin/**",
+        "**/{main,cli,polyfills,setup,*.config}.{ts,tsx,mts,cts,js,jsx,mjs,cjs}",
+      ],
+      rules: { "bun/no-side-effects-on-import": "off" },
     },
     { files: ["**/*.ts"], rules: nodeRules },
     { files: ["**/*.tsx"], rules: jsxRules },

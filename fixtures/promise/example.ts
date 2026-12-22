@@ -1,3 +1,4 @@
+/* eslint-disable bun/no-side-effects-on-import -- Fixture statements run at module scope. */
 export const promise = Promise.resolve()
   // Rule: promise/always-return
   // eslint-disable-next-line promise/always-return promise/prefer-await-to-then

@@ -1,3 +1,4 @@
+/* eslint-disable bun/no-side-effects-on-import -- Fixture statements run at module scope. */
 // eslint-disable-next-line max-classes-per-file
 import { readFileSync } from "node:fs";
 // Rule: eslint/no-duplicate-imports

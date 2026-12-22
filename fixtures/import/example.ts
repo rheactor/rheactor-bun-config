@@ -1,3 +1,4 @@
+/* eslint-disable bun/no-side-effects-on-import -- Fixture statements run at module scope. */
 "use strict";
 
 export const test = 123;

@@ -1,3 +1,4 @@
+/* eslint-disable bun/no-side-effects-on-import -- Fixture statements run at module scope. */
 // Rule: typescript/triple-slash-reference
 // eslint-disable-next-line typescript/triple-slash-reference
 /// <reference path="../unicorn/support.ts" />
