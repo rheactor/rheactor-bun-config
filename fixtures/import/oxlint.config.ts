@@ -5,4 +5,5 @@ const config = {
   plugins: ["import"],
 };
 
+// eslint-disable-next-line import/no-default-export -- Configuration entry point.
 export default config;

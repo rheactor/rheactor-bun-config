@@ -47,7 +47,7 @@ import * as support from "#fixtures/import/support";
 export const missingNamespaceMember = support.notExported;
 
 // Rule: import/no-anonymous-default-export
-// oxlint-disable-next-line import/no-anonymous-default-export
+// oxlint-disable-next-line import/no-anonymous-default-export import/no-default-export
 export default () => ({ value: 1 });
 
 // Rule: import/no-mutable-exports

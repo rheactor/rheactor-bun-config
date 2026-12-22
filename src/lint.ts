@@ -225,7 +225,7 @@ export const allRules: RuleMap = {
   "import/no-anonymous-default-export": ["warn", { allowCallExpression: false, allowObject: true }],
   // "import/no-commonjs": "off",
   "import/no-cycle": "warn",
-  // "import/no-default-export": "off",
+  "import/no-default-export": "warn",
   // "import/no-duplicates": "off",
   // "import/no-dynamic-require": "off",
   "import/no-empty-named-blocks": "warn",
@@ -826,6 +826,15 @@ const config = {
   ignorePatterns: [...defaultIgnorePatterns],
   rules: allRules,
   overrides: [
+    {
+      files: [
+        "**/*.config.*",
+        "**/app/**/{page,layout,template,loading,error,global-error,not-found,global-not-found,default,forbidden,unauthorized,icon,apple-icon,opengraph-image,twitter-image,manifest,robots,sitemap}.{js,jsx,ts,tsx}",
+        "**/pages/**/*.{js,jsx,ts,tsx}",
+        "**/{middleware,proxy}.{js,ts}",
+      ],
+      rules: { "import/no-default-export": "off" },
+    },
     { files: ["**/*.ts"], rules: nodeRules },
     { files: ["**/*.tsx"], rules: jsxRules },
     {
@@ -863,4 +872,5 @@ const config = {
   },
 };
 
+// eslint-disable-next-line import/no-default-export -- Configuration entry point.
 export default config;
