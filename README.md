@@ -107,6 +107,10 @@ como `h1`. Em JS e TS, a regra também verifica referências.
 - Em testes TypeScript (`*.test.*` e `*.spec.*`), use `!` para dados conhecidos. No código de
   produção, justifique exceções locais quando o algoritmo garantir a existência do valor. Valide
   dados externos.
+- Mantenha inicializações baratas e essenciais no módulo. Para estruturas custosas de uso opcional,
+  construa no primeiro acesso e reutilize o resultado. Inicie conexões e servidores explicitamente.
+  Se `bun/no-side-effects-on-import` avisar sobre uma inicialização essencial, justifique a exceção
+  local em vez de apenas envolver o código em uma função chamada na importação.
 - Em funções assíncronas, use `return await` para manter a função na pilha de erros. Paralelize
   operações independentes quando isso não alterar o tratamento de falhas. Use `Bun.sleep` só em
   código exclusivo do Bun. A regra cobre arquivos `*.bun.ts`, `*.bun.js` e diretórios `bun/`.
