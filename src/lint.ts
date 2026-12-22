@@ -866,6 +866,10 @@ const config = {
       ],
       rules: { "bun/no-side-effects-on-import": "off" },
     },
+    {
+      files: ["**/*.bun.{js,ts}", "**/bun/**/*.{ts,js,mjs,mts}"],
+      rules: { "bun/prefer-builtin-sleep": "warn" },
+    },
     { files: ["**/*.ts"], rules: nodeRules },
     { files: ["**/*.tsx"], rules: jsxRules },
     {
