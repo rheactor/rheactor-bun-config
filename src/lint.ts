@@ -665,6 +665,7 @@ export const jsxRules: RuleMap = {
   // "react/immutability": "warn",
   "react/incompatible-library": "off",
   "react/invariant": "warn",
+  "react/destructuring-assignment": "warn",
   "react/jsx-boolean-value": "warn",
   "react/jsx-curly-brace-presence": "warn",
   "react/jsx-fragments": "warn",
