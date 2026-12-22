@@ -333,6 +333,7 @@ export const allRules: RuleMap = {
   // "typescript/no-floating-promises": "warn",
   // "typescript/no-for-in-array": "warn",
   // "typescript/no-implied-eval": "warn",
+  "typescript/no-generated-empty-object-type": "error",
   "typescript/no-import-type-side-effects": "warn",
   "typescript/no-inferrable-types": "warn",
   "typescript/no-invalid-void-type": ["warn", { allowAsThisParameter: true }],
