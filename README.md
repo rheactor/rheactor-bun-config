@@ -92,3 +92,33 @@ bun run lint
 O Bun pode retornar sucesso com avisos. Para exigir zero avisos, acrescente `--max-warnings=0` à
 chamada do linter. Em JSX e TSX, `eslint/id-match` verifica apenas declarações para aceitar tags
 como `h1`. Em JS e TS, a regra também verifica referências.
+
+## Convenções e limites do Bun 1.5
+
+- Use exportações nomeadas. Configurações e pontos de entrada convencionais do Next.js podem
+  exportar por padrão. Acrescente exceções locais para outros contratos de framework.
+- Prefira desestruturar várias propriedades do mesmo objeto. Para uma só, o acesso direto é válido.
+  Desestruture props na assinatura e agrupe atributos JSX por finalidade, preservando a ordem de
+  spreads. Use objetos inline simples e extraia componentes reutilizáveis.
+- Use `T[]` para tipos simples, `Array<T>` para tipos complexos e `ReadonlyArray<T>` para coleções
+  somente leitura. Reserve `readonly` para contratos imutáveis. Prefira uniões de literais quando
+  não precisar de um enum em execução. Preserve a ordem de domínio e ordene tipos primitivos
+  alfabeticamente. Prefira membros de enum nomeados e valide dados externos antes de conversões.
+- Em funções assíncronas, use `return await` para manter a função na pilha de erros. Paralelize
+  operações independentes quando isso não alterar o tratamento de falhas. Use `Bun.sleep` só em
+  código exclusivo do Bun. A regra cobre arquivos `*.bun.ts`, `*.bun.js` e diretórios `bun/`.
+- Prefira atualizações funcionais como `setCount((state) => state + 1)`. A regra nativa detecta
+  spreads do próprio estado. Para efeitos que leem o valor mais recente sem renovar a inscrição,
+  prefira `useEffectEvent` no React 19.2 ou superior. Desative `bun/react-no-latest-value-ref`
+  localmente em versões anteriores.
+- Defina timeouts de rede apropriados. A regra de fetch sugere `AbortSignal.timeout` para timers
+  manuais. Cabe ao projeto definir os limites e conferir requisições sem sinal. Centralize a
+  validação de ambiente e configure `bun/prefer-local-module` e `bun/no-restricted-text` quando
+  houver padrões específicos. Declare exceções locais para scripts de inicialização.
+- O formatter preserva objetos quebrados após a abertura e agrupa imports. O lint ordena os nomes
+  dentro das chaves. Scripts seguem a ordem alfabética como alternativa à ordem por fluxo.
+- O Bun formata JSDoc e mantém uma linha entre descrição e tags. As tags ficam consecutivas. O lint
+  nativo não valida essas tags. Use nome e descrição em `@param` e `@property` quando presentes. Em
+  JS, inclua o tipo em `@param` e `@returns`, e tipo e descrição em `@yields` quando aplicável. Em
+  TS, documente retornos quando acrescentar informação. Use `@throws` apenas quando útil, sempre com
+  tipo e descrição.
