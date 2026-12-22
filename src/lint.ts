@@ -893,6 +893,10 @@ const config = {
       },
     },
     { files: ["**/*.test.ts", "**/*.test.tsx"], rules: vitestRules },
+    {
+      files: ["**/*.{test,spec}.{ts,tsx,mts,cts}"],
+      rules: { "typescript/no-non-null-assertion": "off" },
+    },
   ],
   options: {
     typeAware: true,

@@ -104,6 +104,9 @@ como `h1`. Em JS e TS, a regra também verifica referências.
   somente leitura. Reserve `readonly` para contratos imutáveis. Prefira uniões de literais quando
   não precisar de um enum em execução. Preserve a ordem de domínio e ordene tipos primitivos
   alfabeticamente. Prefira membros de enum nomeados e valide dados externos antes de conversões.
+- Em testes TypeScript (`*.test.*` e `*.spec.*`), use `!` para dados conhecidos. No código de
+  produção, justifique exceções locais quando o algoritmo garantir a existência do valor. Valide
+  dados externos.
 - Em funções assíncronas, use `return await` para manter a função na pilha de erros. Paralelize
   operações independentes quando isso não alterar o tratamento de falhas. Use `Bun.sleep` só em
   código exclusivo do Bun. A regra cobre arquivos `*.bun.ts`, `*.bun.js` e diretórios `bun/`.
