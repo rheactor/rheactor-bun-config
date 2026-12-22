@@ -5,20 +5,18 @@
   "license": "MIT",
   "files": [
     "AGENTS.md",
-    "src",
-    "oxfmt.config.ts",
-    "oxlint.config.ts"
+    "src"
   ],
   "type": "module",
   "imports": {
-    "#/*": "./src/*",
+    "#ignore-patterns": "./src/ignore-patterns.ts",
     "#fixtures/*": "./fixtures/*",
-    "#oxfmt.config.ts": "./oxfmt.config.ts",
-    "#oxlint.config.ts": "./oxlint.config.ts"
+    "#oxfmt.config.ts": "./src/fmt.ts",
+    "#oxlint.config.ts": "./src/lint.ts"
   },
   "exports": {
-    "./fmt": "./oxfmt.config.ts",
-    "./lint": "./oxlint.config.ts"
+    "./fmt": "./src/fmt.ts",
+    "./lint": "./src/lint.ts"
   },
   "scripts": {
     "check:fmt": "bun fmt --check . '!fixtures/eslint/example-bom.ts'",

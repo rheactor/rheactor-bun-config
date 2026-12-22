@@ -5,10 +5,10 @@
     "noEmit": true,
     "types": ["node", "react"],
     "paths": {
-      "#/*": ["./src/*"],
+      "#ignore-patterns": ["./src/ignore-patterns.ts"],
       "#fixtures/*": ["./fixtures/*"],
-      "#oxfmt.config.ts": ["./oxfmt.config.ts"],
-      "#oxlint.config.ts": ["./oxlint.config.ts"]
+      "#oxfmt.config.ts": ["./src/fmt.ts"],
+      "#oxlint.config.ts": ["./src/lint.ts"]
     }
   },
   "include": [
