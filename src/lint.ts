@@ -198,7 +198,7 @@ export const allRules: RuleMap = {
   // "eslint/require-await": "off",
   "eslint/require-unicode-regexp": ["warn", { requireFlag: "v" }],
   // "eslint/require-yield": "warn",
-  // "eslint/sort-imports": "off",
+  "eslint/sort-imports": ["warn", { ignoreDeclarationSort: true, ignoreCase: true }],
   // "eslint/sort-keys": "off",
   // "eslint/sort-vars": "off",
   "eslint/symbol-description": "warn",
