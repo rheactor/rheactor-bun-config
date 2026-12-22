@@ -411,7 +411,7 @@ export const allRules: RuleMap = {
     },
   ],
   // "typescript/restrict-template-expressions": "warn",
-  "typescript/return-await": ["warn", "error-handling-correctness-only"],
+  "typescript/return-await": ["warn", "always"],
   "typescript/strict-boolean-expressions": "warn",
   "typescript/strict-void-return": "warn",
   "typescript/switch-exhaustiveness-check": "warn",
