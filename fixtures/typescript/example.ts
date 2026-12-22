@@ -127,7 +127,7 @@ export const noExplicitAny: any = "123";
 const numberOrNull: { bar: number } | null = null;
 
 // Rule: typescript/no-extra-non-null-assertion
-// oxlint-disable-next-line typescript/no-unnecessary-type-assertion typescript/no-extra-non-null-assertion
+// oxlint-disable-next-line typescript/no-unnecessary-type-assertion typescript/no-extra-non-null-assertion typescript/no-non-null-assertion
 export const noExtraNonNullAssertion = numberOrNull!!.bar;
 
 // Rule: typescript/no-extraneous-class
@@ -201,7 +201,7 @@ noNonNullAssertedNullishCoalescing ?? "";
 
 export function noNonNullAssertedOptionalChain(objectNullable?: { abc: 123 }) {
   // Rule: typescript/no-non-null-asserted-optional-chain
-  // oxlint-disable-next-line typescript/no-non-null-asserted-optional-chain
+  // oxlint-disable-next-line typescript/no-non-null-asserted-optional-chain typescript/no-non-null-assertion
   return objectNullable?.abc!;
 }
 
@@ -559,13 +559,13 @@ export function unifiedSignatures(_param: string | number) {
 declare const maybeNumber: number | undefined;
 
 // Rule: typescript/no-confusing-non-null-assertion
-// oxlint-disable-next-line eslint/eqeqeq typescript/no-confusing-non-null-assertion
+// oxlint-disable-next-line eslint/eqeqeq typescript/no-confusing-non-null-assertion typescript/no-non-null-assertion
 export const confusingNonNullAssertion = maybeNumber! == 1;
 
 const maybeString = Math.random() > 0.5 ? "value" : undefined;
 
 // Rule: typescript/no-non-null-asserted-nullish-coalescing
-// oxlint-disable-next-line typescript/no-unnecessary-condition typescript/no-non-null-asserted-nullish-coalescing
+// oxlint-disable-next-line typescript/no-unnecessary-condition typescript/no-non-null-asserted-nullish-coalescing typescript/no-non-null-assertion
 export const nonNullAssertedNullishCoalescing = maybeString! ?? "fallback";
 
 // Rule: typescript/no-unnecessary-boolean-literal-compare

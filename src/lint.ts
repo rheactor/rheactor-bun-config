@@ -344,7 +344,7 @@ export const allRules: RuleMap = {
   // "typescript/no-namespace": "off",
   "typescript/no-non-null-asserted-nullish-coalescing": "warn",
   // "typescript/no-non-null-asserted-optional-chain": "warn",
-  // "typescript/no-non-null-assertion": "off",
+  "typescript/no-non-null-assertion": "warn",
   // "typescript/no-redundant-type-constituents": "warn",
   // "typescript/no-require-imports": "off",
   // "typescript/no-restricted-types": "off",
