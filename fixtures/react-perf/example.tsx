@@ -18,7 +18,7 @@ export function Component({ ..._props }: Properties) {
         // oxlint-disable-next-line react-perf/jsx-no-new-array-as-prop
         array={[1, 2, 3]}
         // Rule: react-perf/jsx-no-new-object-as-prop
-        // oxlint-disable-next-line react-perf/jsx-no-new-object-as-prop
+        // Inline objects are allowed.
         obj={{ abc: 123 }}
       />
     </div>
